@@ -1,0 +1,12 @@
+services:
+  agentforge:
+    build: .
+    container_name: agentforge-flagship
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env.example
+    volumes:
+      - ./data:/app/data
+      - ./eval:/app/eval
+    restart: unless-stopped

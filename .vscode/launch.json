@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "AgentForge: FastAPI Server",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": ["app.main:app", "--reload", "--port", "8000"],
+      "jinja": true
+    },
+    {
+      "name": "AgentForge: Run Eval Gate",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "eval.run_eval"
+    }
+  ]
+}

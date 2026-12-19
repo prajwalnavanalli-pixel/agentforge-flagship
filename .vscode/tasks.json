@@ -1,0 +1,17 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Tests (pytest)",
+      "type": "shell",
+      "command": "${workspaceFolder}/.venv/Scripts/pytest.exe -v",
+      "group": "test"
+    },
+    {
+      "label": "Run Eval CI Gate",
+      "type": "shell",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe -m eval.run_eval",
+      "group": "build"
+    }
+  ]
+}
